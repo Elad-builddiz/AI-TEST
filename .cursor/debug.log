@@ -1,0 +1,7 @@
+{"location":"category-select.tsx:22","message":"CategorySelect value prop changed","data":{"value":null,"isAddingNew":false},"timestamp":1768335552767,"sessionId":"debug-session","runId":"run1","hypothesisId":"C"}
+{"location":"quick-add-task.tsx:27","message":"Component mounted - initial state","data":{"priority":"medium","deadline":"2026-01-13","categoryId":null,"titleInputExists":true},"timestamp":1768335552768,"sessionId":"debug-session","runId":"run1","hypothesisId":"D"}
+{"location":"quick-add-task.tsx:30","message":"Focus attempt completed","data":{"focused":true},"timestamp":1768335552768,"sessionId":"debug-session","runId":"run1","hypothesisId":"D"}
+{"location":"category-select.tsx:22","message":"CategorySelect value prop changed","data":{"value":null,"isAddingNew":false},"timestamp":1768335552770,"sessionId":"debug-session","runId":"run1","hypothesisId":"C"}
+{"location":"quick-add-task.tsx:27","message":"Component mounted - initial state","data":{"priority":"medium","deadline":"2026-01-13","categoryId":null,"titleInputExists":true},"timestamp":1768335552770,"sessionId":"debug-session","runId":"run1","hypothesisId":"D"}
+{"location":"quick-add-task.tsx:30","message":"Focus attempt completed","data":{"focused":true},"timestamp":1768335552770,"sessionId":"debug-session","runId":"run1","hypothesisId":"D"}
+{"location":"category-select.tsx:22","message":"CategorySelect value prop changed","data":{"value":null,"isAddingNew":false},"timestamp":1768335552834,"sessionId":"debug-session","runId":"run1","hypothesisId":"C"}
